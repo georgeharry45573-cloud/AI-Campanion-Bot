@@ -1,0 +1,6 @@
+python-telegram-bot==21.4
+ollama==0.3.3
+openai-whisper==20231117
+pyttsx3==2.90
+pydub==0.25.1
+PyPDF2==3.0.1
